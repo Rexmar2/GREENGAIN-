@@ -65,8 +65,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         if (isset($urlErrors[$_GET['error'] ?? ''])): ?>
             <div class="alert alert-danger py-2"><?= e($urlErrors[$_GET['error']]) ?></div>
         <?php endif; ?>
-
-        <form method="POST">
+        
+ <form method="POST">
             <?= csrfField() ?>
             <label class="form-label">Username or email</label>
             <input type="text" name="login" class="form-control mb-2" required>
@@ -74,6 +74,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <input type="password" name="password" class="form-control mb-3" required>
             <button type="submit" class="btn btn-gg w-100">Sign In</button>
         </form>
+
 
         <hr>
         <a href="<?= BASE_URL ?>/auth/google-redirect.php" class="btn btn-google w-100">

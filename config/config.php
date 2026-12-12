@@ -18,10 +18,10 @@ require_once __DIR__ . '/../functions/sessions.php';
 require_once __DIR__ . '/../functions/disposals.php';
 
 // Must match your folder name in htdocs
-define('BASE_URL', getenv('GG_BASE_URL') ?: 'http://localhost/GREENGAIN-');
+define('BASE_URL', getenv('GG_BASE_URL') ?: 'http://localhost/GREENGAIN_IT64');
 
 define('DB_HOST', getenv('GG_DB_HOST') ?: 'localhost');
-define('DB_NAME', getenv('GG_DB_NAME') ?: 'it64b');
+define('DB_NAME', getenv('GG_DB_NAME') ?: 'it64');
 define('DB_USER', getenv('GG_DB_USER') ?: 'root');
 define('DB_PASS', getenv('GG_DB_PASS') ?: '');
 

@@ -1,5 +1,5 @@
 <?php
-// Activity log (from IT34B). Records who did what, from where.
+
 
 function logActivity($pdo, $user_id, $user_email, $action, $status = 'success')
 {
