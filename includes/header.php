@@ -27,12 +27,15 @@ $home = $role ? BASE_URL . '/app/' . $role . '/index.php' : BASE_URL . '/index.p
                 <?php if ($role === 'admin'): ?>
                     <li class="nav-item"><a class="nav-link <?= $activeNav === 'admin' ? 'active' : '' ?>" href="<?= BASE_URL ?>/app/admin/index.php">Admin</a></li>
                 <?php endif; ?>
-                <?php if ($role === 'admin' || $role === 'manager'): ?>
-                    <li class="nav-item"><a class="nav-link <?= $activeNav === 'manager' ? 'active' : '' ?>" href="<?= BASE_URL ?>/app/manager/index.php">Record Waste</a></li>
-                <?php endif; ?>
-                <?php if ($role === 'user'): ?>
-                    <li class="nav-item"><a class="nav-link <?= $activeNav === 'user' ? 'active' : '' ?>" href="<?= BASE_URL ?>/app/user/index.php">My Points</a></li>
-                <?php endif; ?>
+              <?php if ($role === 'manager'): ?>
+    <li class="nav-item"><a class="nav-link <?= $activeNav === 'manager' ? 'active' : '' ?>" href="<?= BASE_URL ?>/app/manager/index.php">Record Waste</a></li>
+    <li class="nav-item"><a class="nav-link <?= $activeNav === 'redemptions' ? 'active' : '' ?>" href="<?= BASE_URL ?>/app/manager/redemptions.php">Redemptions</a></li>
+<?php endif; ?>
+<?php if ($role === 'user'): ?>
+    <li class="nav-item"><a class="nav-link <?= $activeNav === 'user' ? 'active' : '' ?>" href="<?= BASE_URL ?>/app/user/index.php">My Points</a></li>
+    <li class="nav-item"><a class="nav-link <?= $activeNav === 'rewards' ? 'active' : '' ?>" href="<?= BASE_URL ?>/app/user/rewards.php">Rewards</a></li>
+<?php endif; ?>
+
             </ul>
             <ul class="navbar-nav">
                 <?php if ($role): ?>
